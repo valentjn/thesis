@@ -55,8 +55,13 @@ Erneuerung der Promotionsurkunde
 Akteneinsicht
 Inkrafttreten und Übergangsbestimmungen
 
-§ 1 Allgemeines
-(1) Die Universität Stuttgart verleiht auf Beschluss der Promotionsausschüsse der
+§1
+
+Allgemeines
+
+(1)
+
+Die Universität Stuttgart verleiht auf Beschluss der Promotionsausschüsse der
 Fakultäten
 - Architektur und Stadtplanung,
 - Bau- und Umweltingenieurwissenschaften,
@@ -95,12 +100,13 @@ auf Beschluss der Promotionsausschüsse
 - des Stuttgarter Zentrums für Simulationswissenschaften
 den akademischen Grad einer Doktorin der Wirtschafts- und Sozialwissenschaften bzw.
 den eines Doktors der Wirtschafts- und Sozialwissenschaften (Dr. rer. pol.).
-(2) Der Doktorgrad wird auf Grund einer von der Bewerberin oder vom Bewerber verfassten
+
+(2)
+
+Der Doktorgrad wird auf Grund einer von der Bewerberin oder vom Bewerber verfassten
 wissenschaftlichen Abhandlung (Dissertation) und einer mündlichen Prüfung verliehen.
 
-2
-
-§2
+§2
 
 Dissertation
 
@@ -166,13 +172,7 @@ Hochschule oder anderen Hochschule mit Promotionsrecht in der Bundesrepublik
 Deutschland;
 das Prüfungsergebnis muss erkennen lassen, dass die Bewerberin oder der
 Bewerber zu weiterer wissenschaftlicher Forschungsarbeit befähigt ist;
-
-1
-
-Die Promotionsfächer ergeben sich aus der Institutsliste.
-3
-
-2. die schwerpunktmäßige Übereinstimmung des Fachgebiets, das der geplanten
+2. die schwerpunktmäßige Übereinstimmung des Fachgebiets, das der geplanten
 Dissertation zugrunde liegt, mit dem Studienfach; bei Bewerberinnen oder
 Bewerbern mit einem Abschluss in einem Kombinationsstudiengang, insbesondere
 mit Master-, Magister- oder Staatsexamen mit einem Studien-Hauptfach;
@@ -180,7 +180,7 @@ mit Master-, Magister- oder Staatsexamen mit einem Studien-Hauptfach;
 von mindestens einjähriger Dauer an der Universität Stuttgart; diese können auch
 während der Anfertigung der Dissertation abgeleistet werden;
 4. ein von einer Professorin oder einem Professor, Juniorprofessorin oder
-Juniorprofessor, Privat-, Hochschul- oder Universitätsdozentin oder –dozent der
+Juniorprofessor, Privat-, Hochschul- oder Universitätsdozentin oder -dozent der
 Universität Stuttgart, der oder dem das Recht der Berichterin oder des Berichters
 zusteht, oder Honorarprofessorin bzw. Honorarprofessor, der oder dem der
 zuständige Fakultätsrat das Recht einer Berichterin oder eines Berichters
@@ -190,8 +190,9 @@ Forschungsarbeiten zu übernehmen. In besonders begründeten Ausnahmefällen
 kann der Promotionsausschuss die selbständige Betreuung einer Promotion
 herausragend qualifizierten, promovierten Wissenschaftlerinnen oder
 Wissenschaftlern der Fakultät, die an extern begutachteten
-Hochschullehrernachwuchsförderprogrammen teilnehmen (z.B. Emmy-NoetherStipendiatinnen oder -stipendiaten), auch ohne Nachweis einer Habilitation
+Hochschullehrernachwuchsförderprogrammen teilnehmen (z.B. Emmy-Noether-Stipendiatinnen oder -stipendiaten), auch ohne Nachweis einer Habilitation
 übertragen.
+
 (2)
 
 Folgende Abweichungen vom Regelfall sind zulässig; dabei treten die nachstehenden
@@ -214,10 +215,7 @@ auf diesen Gebieten nachweisen (vgl. Abs. 3).
 Stuttgart im Sinne von Abs. 1 Ziff. 3 angehören, haben ein Ausnahmegesuch bei
 der oder dem Vorsitzenden des Promotionsausschusses zu stellen und zu
 begründen.
-
-4
-
-4. Bei Bewerberinnen oder Bewerbern, die ein selbst gewähltes Thema zu
+4. Bei Bewerberinnen oder Bewerbern, die ein selbst gewähltes Thema zu
 untersuchen beabsichtigen, prüft der Promotionsausschuss der jeweiligen Fakultät
 bzw. Einrichtung pflichtgemäß,
 a) ob die betreffende Fakultät bzw. Einrichtung für das in Aussicht genommene
@@ -262,9 +260,7 @@ zuständige Promotionsausschuss auf Vorschlag der vorgesehenen
 Hauptberichterin oder des vorgesehenen Hauptberichters, die oder der der
 entsprechenden Fakultät bzw. Einrichtung angehören muss.
 
-5
-
-(3)
+(3)
 
 Der in Abs. 2 Ziff. 1b oder 2 geforderte Nachweis (Anerkennungsprüfung) ist in der
 Regel auf folgende Weise zu erbringen:
@@ -325,9 +321,7 @@ oder wissenschaftliche Staatsprüfung in Urschrift oder in beglaubigter Abschrif
 Bewerberinnen oder Bewerbern mit einer Abschlussprüfung einer ausländischen
 Hochschule das entsprechende Abschlusszeugnis und bei Bewerberinnen und
 Bewerbern nach § 3 Abs. 2 Ziff. 5 das Zeugnis über die Bachelor-, Diplom- bzw.
-6
-
-Abschlussprüfung und die Bescheinigung des zuständigen Promotionsausschusses
+Abschlussprüfung und die Bescheinigung des zuständigen Promotionsausschusses
 gemäß § 3 Abs. 2 Ziffer 5,
 4. die Angabe der Fakultät oder Einrichtung der Universität Stuttgart, bei der das
 Promotionsverfahren durchgeführt werden soll,
@@ -350,6 +344,7 @@ nähere Angaben über Zeitpunkt, Hochschule, Fakultät und Dissertationsthema,
 9. die Verpflichtung, etwaige anderweitige Promotionsverfahren, die nach dem
 Gesuch auf Annahme als Doktorandin oder Doktorand eingeleitet wurden, sofort
 mitzuteilen; im Übrigen gilt Ziff. 8.
+
 (4)
 
 Die zuständige Stelle der Zentralen Verwaltung überprüft das Vorliegen der Nachweise
@@ -375,9 +370,7 @@ Promotionsverfahren der Zeitpunkt der mündlichen Prüfung nicht mindestens zwei
 Jahre zurückliegt; über begründete Ausnahmefälle entscheidet der Senat auf
 Antrag der Fakultät.
 
-7
-
-(6)
+(6)
 
 Die Annahme als Doktorandin oder Doktorand kann versagt werden,
 1. wenn das Fachgebiet dem der Dissertation eines bereits erfolgreich
@@ -412,11 +405,16 @@ Bewerberinnen oder Bewerber, die als Doktorandinnen oder Doktoranden
 angenommen wurden, können sich für die Dauer der Promotion als
 Promotionsstudierende immatrikulieren.
 
-(10) Bei Ausfall der Betreuerin oder des Betreuers, z.B. durch länger andauernde
+(10)
+
+Bei Ausfall der Betreuerin oder des Betreuers, z.B. durch länger andauernde
 Erkrankung oder dergleichen benennt der Promotionsausschuss im Benehmen mit der
 Doktorandin oder dem Doktoranden eine neue Betreuerin oder einen neuen Betreuer,
 die oder der gemäß § 7 Abs. 3 zur Berichterin oder zum Berichter bestellt werden kann.
-(11) Die Annahme als Doktorandin oder Doktorand soll durch den Promotionsausschuss
+
+(11)
+
+Die Annahme als Doktorandin oder Doktorand soll durch den Promotionsausschuss
 widerrufen werden, wenn
 1. die Dissertation bei Doktorandinnen oder Doktoranden,
 a) die sich überwiegend der Dissertation widmen können, nicht innerhalb von
@@ -431,11 +429,12 @@ und die als Auflagen zu absolvierenden Prüfungen endgültig nicht bestanden ode
 nicht innerhalb einer festgesetzten Frist erfolgreich absolviert wurden. Im letzteren
 Fall gilt dies nicht, wenn die Doktorandin oder der Doktorand das Fristversäumnis
 nicht zu vertreten hat. Hierüber entscheidet der Promotionsausschuss auf Antrag
-8
-
-der Doktorandin oder des Doktoranden im Einvernehmen mit der Betreuerin oder
+der Doktorandin oder des Doktoranden im Einvernehmen mit der Betreuerin oder
 dem Betreuer.
-(12) Die Annahme als Doktorandin oder Doktorand kann durch Beschluss des zuständigen
+
+(12)
+
+Die Annahme als Doktorandin oder Doktorand kann durch Beschluss des zuständigen
 Promotionsausschusses widerrufen werden, wenn
 a) die Doktorandin oder der Doktorand sich nicht um den Fortgang der Dissertation
 bemüht oder dem Thema nicht gewachsen ist,
@@ -446,6 +445,7 @@ beschlossenen Grundsätzen zur Sicherung guter wissenschaftlicher Praxis in der
 jeweils geltenden Fassung vorliegt.
 Der Doktorandin oder dem Doktoranden ist vorher Gelegenheit zur Äußerung zu
 geben.
+
 §5
 
 Promotion bei GRADUS, Mindestqualitätsstandards und Fortschrittsbericht
@@ -490,9 +490,8 @@ festzulegen und in der Promotionsvereinbarung schriftlich festzuhalten. Eine Kop
 Promotionsvereinbarung erhält der Promotionsausschuss. Die absolvierten
 Ausbildungselemente sind mit der Anmeldung zur Prüfung durch eine Bescheinigung
 der Betreuerin oder des Betreuers nachzuweisen (vgl. § 6).
-9
 
-(5)
+(5)
 
 Spätestens 18 Monate nach der Annahme als Doktorandin oder Doktorand soll diese
 oder dieser den Stand ihres oder seines Promotionsvorhabens in einem
@@ -517,7 +516,10 @@ Wurden die in Abs. 4 bis 6 geforderten Ausbildungselemente erfolgreich absolvier
 wird die Teilnahme am Qualifizierungsprogramm der GRADUS auf der
 Promotionsurkunde zertifiziert.
 
-§ 5a Ombudspersonen
+§5a
+
+Ombudspersonen
+
 (1)
 
 Ombudspersonen sind Ansprechpartner für alle Doktorandinnen und Doktoranden der
@@ -553,9 +555,7 @@ zugehenden Informationen nicht selbst zu einschlägigen Handeln, beispielsweise 
 Dekanin oder Dekan, gezwungen sind. Die Amtszeit beträgt 3 Jahre, wobei eine
 erneute Bestellung möglich ist.
 
-10
-
-(4)
+(4)
 
 Die Ombudspersonen stellen eine unabhängige Instanz dar und verstehen sich als
 neutrale Beratungs- und Vermittlungsstelle, die frei von Weisungen ist. Als
@@ -618,9 +618,7 @@ mündliche Prüfung begonnen hat. Das Recht zur Rücknahme gemäß Satz 1 entfä
 sobald die oder der Vorsitzende des Prüfungsausschusses Kenntnis von einer
 versuchten oder begangenen Täuschung in der Dissertation erhalten hat.
 
-11
-
-§7
+§7
 
 Prüfungsorgane
 
@@ -640,7 +638,7 @@ Promotionsausschüsse eingerichtet werden.
 Die oder der Vorsitzende ist die Dekanin oder der Dekan oder eine oder ein von ihr
 bzw. ihm bestellte Vertreterin oder bestellter Vertreter, die oder der für das Amt der
 Dekanin oder des Dekans wählbar sein muss, bzw. die oder der Vorsitzende der vom
-Senat eingerichteten Kommission, der die Ausübung des Promotionsrechtes (z.B.SC
+Senat eingerichteten Kommission, der die Ausübung des Promotionsrechtes (z.B. SC
 SimTech und GSAME) übertragen wurde.
 Alle Entscheidungen nach dieser Ordnung, für die keine besondere Zuständigkeit
 begründet ist, werden vom Promotionsausschuss getroffen.
@@ -678,10 +676,10 @@ im Einzelfall Professorinnen und Professoren der Hochschulen für Angewandte
 Wissenschaften oder Dualen Hochschule Baden-Württemberg bestellt werden. In
 besonders begründeten Fällen kann der Promotionsausschuss auch herausragend
 qualifizierte, promovierte Wissenschaftlerinnen oder Wissenschaftler der Fakultät ohne
-12
+Nachweis der Habilitation, die an einem extern begutachteten
+Hochschullehrernachwuchsförderprogramm teilnehmen (z.B. Emmy-Noether-Stipendiaten), zur
+Berichterin oder zum Berichter bestellen (vgl. § 3 Abs. 1 Nr. 4).
 
-Nachweis der Habilitation, die an einem extern begutachteten
-Hochschullehrernachwuchsförderprogramm teilnehmen (z.B. Emmy-NoetherStipendiaten), zur Berichterin oder zum Berichter bestellen (vgl. § 3 Abs. 1 Nr. 4).
 (4)
 
 Mindestens einer der Berichter muss Professorin oder Professor oder hauptberuflich an
@@ -695,7 +693,10 @@ Bei der Bestellung der Berichterinnen und Berichter hat der Promotionsausschuss 
 deren Unabhängigkeit zu achten.
 Im Zweifelsfall bestellt der Promotionsausschuss weitere Berichterinnen und Berichter.
 
-§ 8 Promotionen in der Graduiertenschule GSAME
+§8
+
+Promotionen in der Graduiertenschule GSAME
+
 (1)
 
 Für Promotionen in der Graduiertenschule „GSAME Graduate School of Excellence
@@ -723,8 +724,8 @@ dieser Promotionsordnung.
 
 Berichterinnen und Berichter sind in der Regel Professorinnen und Professoren sowie
 Juniorprofessorinnen und Juniorprofessoren der Graduiertenschule GSAME. Darüber
-hinaus können weiterhin Privat-, Universitäts- oder Hochschuldozentinnen bzw. –
-dozenten der Graduiertenschule GSAME sowie Professorinnen und Professoren und
+hinaus können weiterhin Privat-, Universitäts- oder Hochschuldozentinnen bzw. -dozenten
+der Graduiertenschule GSAME sowie Professorinnen und Professoren und
 Juniorprofessorinnen und Juniorprofessoren einer Fakultät der Universität Stuttgart
 oder einer anderen Universität, sofern ihnen dort das Recht der Berichterin oder des
 Berichters zusteht, und Honorarprofessorinnen und Honorarprofessoren, denen ein
@@ -736,9 +737,10 @@ Berichter bestellt werden. Mindestens einer der Berichter muss Professorin bzw.
 Professor oder Juniorprofessorin bzw. Juniorprofessor der Graduiertenschule GSAME
 sein.
 
-13
+§8a
 
-§ 8a Promotionen in der Graduiertenschule IMPRS-CMS
+Promotionen in der Graduiertenschule IMPRS-CMS
+
 (1)
 
 Für Promotionen in der „International Max Planck Research School for Condensed
@@ -788,9 +790,7 @@ Max-Planck-Forschungsgruppenleiterinnen oder Max-Planck-Forschungsgruppenleiter,
 die ein extern begutachtetes Verfahren durchlaufen haben, ohne Nachweis der
 Habilitation bestellen.
 
-14
-
-§9
+§9
 
 Promotionen im Stuttgarter Zentrum für Simulationswissenschaften (SC
 SimTech)
@@ -846,9 +846,10 @@ werden. Mindestens eine oder einer der Berichterinnen oder Berichter muss
 Professorin bzw. Professor oder Juniorprofessorin bzw. Juniorprofessor von SC
 SimTech sein.
 
-15
+§10
 
-§ 10 Beurteilung der Dissertation
+Beurteilung der Dissertation
+
 (1)
 
 Die Berichterinnen und Berichter begutachten die Dissertation. Die Begutachtung soll in
@@ -904,11 +905,10 @@ schriftlichen Bescheid. Das Prüfungsverfahren endet in diesem Falle mit der Not
 "nicht bestanden".
 Der Prüfungsausschuss kann beschließen, dass vor Entscheidungen in den unter Ziff.
 2 und 3 genannten Fällen vorher der Promotionsausschuss zu hören ist. Der
-16
-
-Prüfungsausschuss kann die Entscheidung auch aussetzen und dem
+Prüfungsausschuss kann die Entscheidung auch aussetzen und dem
 Promotionsausschuss die Hinzuziehung weiterer Gutachterinnen und Gutachter
 gemäß § 7 Abs. 3 und Abs. 4 vorschlagen.
+
 (5)
 
 Eine abgelehnte Dissertation verbleibt mit allen Gutachten bei den Akten der Fakultät
@@ -922,7 +922,10 @@ stattgefunden hat.
 Die Promotionsausschüsse können bestimmen, dass die Doktorandinnen und
 Doktoranden zu einem öffentlichen Vortrag aufgefordert werden.
 
-§ 11 Mündliche Prüfung
+§11
+
+Mündliche Prüfung
+
 (1)
 
 In der mündlichen Doktorprüfung muss die Doktorandin oder der Doktorand
@@ -971,9 +974,7 @@ sind die Zuhörer ausgeschlossen.
 Zuhörer sind auf Antrag der Doktorandin oder des Doktoranden auszuschließen. Sie
 können aus wichtigem Grund durch den Prüfungsausschuss ausgeschlossen werden.
 
-17
-
-(7)
+(7)
 
 Versäumt eine Doktorandin oder ein Doktorand die Teilnahme an der Prüfung ohne
 triftige Gründe, so gilt die Prüfung als mit "nicht bestanden" bewertet. Die Gründe sind
@@ -981,7 +982,10 @@ der oder dem Vorsitzenden des Prüfungsausschusses unverzüglich unter Vorlage
 geeigneter Nachweise darzulegen. Bei einer gesundheitlichen Beeinträchtigung ist eine
 ärztliche Bescheinigung über die Prüfungsunfähigkeit vorzulegen.
 
-§ 12 Beschluss über das Ergebnis der Prüfung
+§12
+
+Beschluss über das Ergebnis der Prüfung
+
 (1)
 
 Nach Beendigung der Prüfung entscheidet der Prüfungsausschuss einvernehmlich auf
@@ -1031,9 +1035,7 @@ Doktorin bzw. eines Doktors der Naturwissenschaften, einer Doktorin bzw. eines
 Doktors der Philosophie oder einer Doktorin bzw. eines Doktors der Wirtschafts- und
 Sozialwissenschaften zu verleihen.
 
-18
-
-(6)
+(6)
 
 Ist die Prüfung nicht bestanden, so kann sich die Doktorandin oder der Doktorand nur
 einmal, und zwar nicht vor Ablauf von sechs Monaten, zu einer Wiederholung
@@ -1042,7 +1044,10 @@ promovieren, so muss er sich innerhalb eines Jahres anmelden. Dies ist jedoch im
 Falle einer nach § 10 Abs. 4 Ziff. 3 abgelehnten Dissertation ausgeschlossen. Für
 Wiederholungsprüfungen gelten die §§ 10 bis 12 entsprechend.
 
-§ 13 Veröffentlichung der Dissertation
+§13
+
+Veröffentlichung der Dissertation
+
 (1)
 
 Nach der mündlichen Doktorprüfung übergibt die Doktorandin oder der Doktorand der
@@ -1084,9 +1089,7 @@ Weitere Einzelheiten zu den zur Wahl stehenden Veröffentlichungsarten regelt da
 „Merkblatt für Doktorandinnen und Doktoranden über die äußere Form der
 Dissertationen“.
 
-19
-
-(3)
+(3)
 
 Am Schluss der Abhandlung kann der Lebenslauf der Verfasserin oder des Verfassers
 angefügt werden (höchstens eine Seite). Die Pflichtexemplare müssen innerhalb eines
@@ -1109,7 +1112,10 @@ und bestätigt der Zentralen Verwaltung die form- und termingerechte Ablieferung
 Pflichtexemplare. Das Original nebst drei Druckexemplaren behält die Hauptberichterin
 oder der Hauptberichter. Ein Druckexemplar behält die Fakultät bzw. Einrichtung.
 
-§ 14 Promotionsurkunde
+§14
+
+Promotionsurkunde
+
 (1)
 
 Die in deutscher Sprache abgefasste Promotionsurkunde erhält das Datum des Tages
@@ -1141,9 +1147,10 @@ zu beachten und die nachträgliche Pflichtabgabe zu gewährleisten.
 Erst die Aushändigung der Promotionsurkunde berechtigt zur Führung des
 Doktorgrades.
 
-20
+§15
 
-§ 15 Gemeinsame Promotion mit einer ausländischen Hochschule
+Gemeinsame Promotion mit einer ausländischen Hochschule
+
 (1)
 
 Die Universität Stuttgart kann zusammen mit ausländischen wissenschaftlichen
@@ -1152,8 +1159,7 @@ Hochschulen in einem gemeinsam durchgeführten Promotionsverfahren einen der in
 gemeinsame Betreuung durch je eine Betreuerin oder einen Betreuer und einen
 jeweils einsemestrigen Aufenthalt an den beteiligten Hochschulen vor. Der Doktorgrad
 kann wahlweise in der Form der Universität Stuttgart oder in der Form der
-ausländischen Hochschule geführt werden, näheres regelt die Vereinbarung nach Abs.
-2.
+ausländischen Hochschule geführt werden, näheres regelt die Vereinbarung nach Abs. 2.
 
 (2)
 
@@ -1174,7 +1180,10 @@ sind neben Deutsch auch Englisch und Französisch.
 Die Pflicht zur Veröffentlichung der Dissertation und die Rechte an ihr richten sich nach
 den Vorschriften der beteiligten Hochschulen.
 
-§ 16 Täuschung
+§16
+
+Täuschung
+
 (1)
 
 Wird vor Aushändigung der Promotionsurkunde festgestellt, dass die Annahme bzw.
@@ -1197,9 +1206,10 @@ Landesverwaltungsverfahrensgesetzes (LVwVfG) zurückgenommen werden.
 Die Entziehung des Doktorgrades erfolgt durch den Promotionsausschuss entsprechend den
 gesetzlichen Bestimmungen. Die Kandidatin oder der Kandidat ist vorher zu hören.
 
-21
+§18
 
-§ 18 Ehrenpromotion
+Ehrenpromotion
+
 (1)
 
 Die Universität Stuttgart verleiht auf Antrag der für den jeweiligen Doktorgrad
@@ -1214,7 +1224,7 @@ Ehrungsvorschlag wird den Senatsmitgliedern in einer Sitzung des Senats unterbre
 Lesung Einsicht in die Unterlagen. Einwände sind der Rektorin oder dem Rektor
 möglichst umgehend mitzuteilen. Der Senat kann eine Kommission zur Prüfung des
 Vorschlags einsetzen. Der Senat beschließt über die Verleihung der Ehrendoktorwürde
-in einer weiteren Sitzung (2. Lesung). Hierbei bedarf es der Zustimmung von ZweiDritteln der stimmberechtigten Mitglieder.
+in einer weiteren Sitzung (2. Lesung). Hierbei bedarf es der Zustimmung von Zwei-Dritteln der stimmberechtigten Mitglieder.
 
 (3)
 
@@ -1237,15 +1247,19 @@ der oder des Promovierten gewürdigt werden.
 Die Promotionsurkunde kann im 50. Jubiläumsjahr ihrer Erlangung auf Vorschlag der
 zuständigen Fakultät von der Rektorin oder vom Rektor in feierlicher Form erneuert werden.
 
-§ 20 Akteneinsicht
+§20
+
+Akteneinsicht
+
 (1) Bis zu einem Jahr nach der mündlichen Prüfung hat die Kandidatin oder der Kandidat
 ein Recht auf Einsicht in die Promotionsakte einschließlich der Gutachten.
 (2) Der Antrag auf Akteneinsicht ist schriftlich bei der dem Promotionsausschuss
 vorsitzenden Person zu stellen; diese bestimmt Ort und Zeit der Akteneinsicht.
 
-22
+§21
 
-§ 21 Inkrafttreten und Übergangsbestimmungen
+Inkrafttreten und Übergangsbestimmungen
+
 (1)
 
 Diese Neufassung der Promotionsordnung tritt am 01. April 2016 in Kraft.
